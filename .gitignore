@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+listings.csv
+calendar.csv
+reviews.csv
+*.csv.gz
+.DS_Store
+Thumbs.db
